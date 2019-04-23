@@ -10,7 +10,7 @@ Study C, followed by Binary Exploitation and Reverse Engineering C
 
 ### **Activities that will help me attain this objective**
 1. Complete C Programming Language, 2nd Edition by Brian W. Kernighan
-2 and 3. Complete Ch 3 in Computer Systems and Art of Exploitation
+* 2 and 3. Complete Ch 3 in Computer Systems and Art of Exploitation
 
 ### **What will be evaluated**
 1. Exercise problems-- Two chapters a week. And a project in C at a later date 
