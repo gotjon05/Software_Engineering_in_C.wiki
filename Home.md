@@ -11,7 +11,7 @@ Study C, followed by Binary Exploitation and Reverse Engineering C
 ### **Activities that will help me attain this objective**
 1. Complete C Programming Language, 2nd Edition by Brian W. Kernighan
 2. Exercises Ch 3 in Computer Systems.
-3. * Exercises in 0x300 in Art of Exploitation by Jon Erickson. * we
+3. Exercises in 0x300 in Art of Exploitation by Jon Erickson. Recording my thought process and questions as I solve challenges
 
 ### **What will be evaluated**
 1. Exercise problems-- Two chapters a week. And a project in C at a later date 
