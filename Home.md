@@ -4,17 +4,17 @@
 Study C followed by Reverse Engineering and Binary Exploitation in C
 
  ### **Learning Objectives**
-1. Develop a background in C for programming and interpreting the assembly of large C programs
-
-2. 
+1. Develop the foundations in C to create a project that demonstrates a good understanding 
+2. Fluency in x64 architecture and ability to read and understand the assembly of large programs
+3. Learn binary exploitation techniques in the 90s and proceed to more modern techniques
 
 ### **Activities that will help me attain this objective**
 1. Complete C Programming Language, 2nd Edition by Brian W. Kernighan
+2. Complete Ch 3 in Computer Systems and Art of Exploitation
 
 ### **What will be evaluated**
-1. Exercise problems-- Two chapters a week.
-
-
+1. Exercise problems-- Two chapters a week. And a project in C at a later date 
+2. Exercise problems, RPISEC bomb and lab and Carnagie Mellon Bomb Lab
 
 
 
