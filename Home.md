@@ -7,7 +7,7 @@ Study C followed by Reverse Engineering and Binary Exploitation in C
 ### **Learning Objectives**
 A. Complete C Programming Language, 2nd Edition by Brian W. Kernighan
 
-**### What will be evaluated**
+### **What will be evaluated**
 A. 
 
 
