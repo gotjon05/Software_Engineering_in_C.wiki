@@ -1,4 +1,4 @@
-**# Software Engineering in C **
+**Software Engineering in C**
 
 ### **Description **
 Study C and Reverse Engineering and Binary Exploitation in C
