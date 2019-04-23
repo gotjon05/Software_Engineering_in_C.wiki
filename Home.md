@@ -1,7 +1,7 @@
 # **Software Engineering in C**
 
 ### **Description**
-Study C followed by Reverse Engineering and Binary Exploitation in C
+Study C, Binary Exploitation and Reverse Engineering C
 
  ### **Learning Objectives**
 1. Develop the foundations in C to create a project that demonstrates a good understanding 
