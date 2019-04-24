@@ -18,4 +18,8 @@ Study C, followed by Binary Exploitation and Reverse Engineering C
 2. Exercise problems, RPISEC bomb and lab and Carnagie Mellon Bomb Lab
 3. Exercises problems in 0x300 in Art of Exploitation by Jon Erickson
 
+# **Syllabus**
+
+### **Week One**
+
 
