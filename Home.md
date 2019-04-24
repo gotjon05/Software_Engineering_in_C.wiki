@@ -21,5 +21,4 @@ Study C, followed by Binary Exploitation and Reverse Engineering C
 # **Syllabus**
 
 ### **Week One**
-
-
+Chapter 1-5 of C Programming Language, 2nd Edition
