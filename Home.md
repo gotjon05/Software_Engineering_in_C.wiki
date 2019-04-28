@@ -20,5 +20,7 @@ Study C, followed by Binary Exploitation and Reverse Engineering C
 
 # **Syllabus**
 
-### **Week One**
-Chapter 1-5 of C Programming Language, 2nd Edition
+### **Week One (April 22nd - April 30th**
+Exercises 1-16 of Learning C the Hard Way
+
+### **Week Two (May 1st - May 7th**
